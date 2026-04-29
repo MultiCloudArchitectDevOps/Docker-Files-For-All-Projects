@@ -30,10 +30,12 @@ EXPOSE 3000
 
 CMD ["npm", "start"]
 
+---
 
+#optimized Dockerfile (Large Image)
 
 # optimized Dockerfile (small Image)
-
+```dockerfile
 FROM node:18-alpine
 
 WORKDIR /app
